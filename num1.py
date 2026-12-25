@@ -1,4 +1,4 @@
 a = int(input("Enter a number: "))
 b = int(input("Enter another number: "))
 c = int(input("Enter a third number: "))
-print("The sum of", a, ",", b, "and", c, "is", a + b + c)
+print("the sum of all three numbers is", a + b + c)
